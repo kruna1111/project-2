@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | CloudNest</title>
+  <meta name="description" content="Sample CloudNest projects: scaling, pipelines, infrastructure as code and monitoring.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 34" aria-hidden="true"><ellipse cx="20" cy="13" rx="9.5" ry="12.5" fill="#f7bc3d"/><path d="M2 16h36c0 10-8 17-18 17S2 26 2 16z" fill="#7a4527"/><path d="M6 22h28M10 28h20" stroke="#a9dcd8" stroke-width="2.4" stroke-linecap="round"/></svg>CloudNest</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a class="btn" href="contact.html">Contact us</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-open">
+    <div class="wrap">
+      <h1>What changed, and how</h1>
+      <p class="lead">Four sample projects. Each picture shows the main parts and what sits inside what.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <article class="project">
+        <div>
+          <h2>A clinic booking site that stays up at 9 am</h2>
+          <p>Patients all book at the same hour. One server could not cope, so the site now runs as several copies and adds more each morning.</p>
+          <dl class="facts">
+            <div><dt>Before</dt><dd>One server, restarted by hand</dd></div>
+            <div><dt>Now</dt><dd>Three to eight copies, set by traffic</dd></div>
+            <div><dt>Tools</dt><dd>EKS, Terraform, CloudWatch</dd></div>
+          </dl>
+        </div>
+        <div class="box l1">Cluster<div class="row"><div class="box l3">Node 1<div class="row"><div class="box y">Booking</div><div class="box y">Booking</div></div></div><div class="box l3">Node 2<div class="row"><div class="box y">Booking</div><div class="box y">Payments</div></div></div></div></div>
+      </article>
+      <article class="project">
+        <div>
+          <h2>An online shop that releases on Fridays</h2>
+          <p>Releases used to mean copying files at midnight. Now each change goes through tests, a test server and an approval before it goes live.</p>
+          <dl class="facts">
+            <div><dt>Before</dt><dd>Files copied by hand</dd></div>
+            <div><dt>Now</dt><dd>One pipeline, one approval</dd></div>
+            <div><dt>Tools</dt><dd>Jenkins, SonarQube, Docker</dd></div>
+          </dl>
+        </div>
+        <div class="box l1">Pipeline<div class="row"><div class="box l2">Build<div class="row"><div class="box y">Tests</div></div></div><div class="box l3">Test server<div class="row"><div class="box y">Shop</div></div></div><div class="box l4">Live server<div class="row"><div class="box y">Shop</div></div></div></div></div>
+      </article>
+      <article class="project">
+        <div>
+          <h2>A delivery app you can rebuild from a folder</h2>
+          <p>Nobody knew how the old servers were set up. We wrote the whole setup as code, so a lost server is now a short job and not a crisis.</p>
+          <dl class="facts">
+            <div><dt>Before</dt><dd>Settings in one person's head</dd></div>
+            <div><dt>Now</dt><dd>Everything in Git, reviewed</dd></div>
+            <div><dt>Tools</dt><dd>Terraform, Ansible, S3</dd></div>
+          </dl>
+        </div>
+        <div class="box l1">Network<div class="row"><div class="box l2">Public area<div class="row"><div class="box y">Load balancer</div></div></div><div class="box l3">Private area<div class="row"><div class="box y">App</div><div class="box y">Data</div></div></div></div></div>
+      </article>
+      <article class="project">
+        <div>
+          <h2>A school portal with alerts that make sense</h2>
+          <p>The team got hundreds of emails a day and read none of them. We kept the few alerts that need a person and removed the rest.</p>
+          <dl class="facts">
+            <div><dt>Before</dt><dd>Alerts nobody opened</dd></div>
+            <div><dt>Now</dt><dd>A few alerts, each with a next step</dd></div>
+            <div><dt>Tools</dt><dd>CloudWatch, Lambda, SNS</dd></div>
+          </dl>
+        </div>
+        <div class="box l1">Monitoring<div class="row"><div class="box l2">Portal<div class="row"><div class="box y">Slow pages</div></div></div><div class="box l2">Database<div class="row"><div class="box y">Disk space</div></div></div></div><div class="row"><div class="box l4">One message to the person on call</div></div></div>
+      </article>
+    </div>
+  </section>
+  <section class="band close">
+    <div class="wrap">
+      <h2>Tell us what you run today</h2>
+      <a class="btn" href="contact.html">Contact us</a>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo" href="index.html"><svg viewBox="0 0 40 34" aria-hidden="true"><ellipse cx="20" cy="13" rx="9.5" ry="12.5" fill="#f7bc3d"/><path d="M2 16h36c0 10-8 17-18 17S2 26 2 16z" fill="#7a4527"/><path d="M6 22h28M10 28h20" stroke="#a9dcd8" stroke-width="2.4" stroke-linecap="round"/></svg>CloudNest</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="foot-end">
+      <p>CloudNest is a made-up company, built for a DevOps practice project.</p>
+      <p data-version></p>
+    </div>
+  </div>
+</footer>
+<script src="js/version.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

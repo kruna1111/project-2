@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us | CloudNest</title>
+  <meta name="description" content="Tell CloudNest what you run today and what you want to improve.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 34" aria-hidden="true"><ellipse cx="20" cy="13" rx="9.5" ry="12.5" fill="#f7bc3d"/><path d="M2 16h36c0 10-8 17-18 17S2 26 2 16z" fill="#7a4527"/><path d="M6 22h28M10 28h20" stroke="#a9dcd8" stroke-width="2.4" stroke-linecap="round"/></svg>CloudNest</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a class="btn" href="contact.html" aria-current="page">Contact us</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-open">
+    <div class="wrap">
+      <h1>Tell us what you run today</h1>
+      <p class="lead">A few lines are enough. No need for the right technical words.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap split">
+      <div class="stack">
+        <h2>Helpful to include</h2>
+        <ul class="ticks">
+          <li>What your app does and who uses it</li>
+          <li>Where it runs now</li>
+          <li>What goes wrong most often</li>
+        </ul>
+        <p>You can also write to <a href="mailto:hello@cloudnest.example">hello@cloudnest.example</a>.</p>
+      </div>
+      <div>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="service">What do you need help with?</label>
+            <select id="service" name="service">
+              <option>Not sure yet</option>
+              <option>Build: servers and network</option>
+              <option>Ship: releases</option>
+              <option>Watch: monitoring</option>
+              <option>Secure: access and backups</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <div><button class="btn" type="submit">Send message</button></div>
+        </form>
+        <div class="sent" tabindex="-1" hidden>
+          <h3>Your form works</h3>
+          <p>This is a practice site, so the message was checked but not sent anywhere.</p>
+          <p><a href="index.html">Go to the home page</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo" href="index.html"><svg viewBox="0 0 40 34" aria-hidden="true"><ellipse cx="20" cy="13" rx="9.5" ry="12.5" fill="#f7bc3d"/><path d="M2 16h36c0 10-8 17-18 17S2 26 2 16z" fill="#7a4527"/><path d="M6 22h28M10 28h20" stroke="#a9dcd8" stroke-width="2.4" stroke-linecap="round"/></svg>CloudNest</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="foot-end">
+      <p>CloudNest is a made-up company, built for a DevOps practice project.</p>
+      <p data-version></p>
+    </div>
+  </div>
+</footer>
+<script src="js/version.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
